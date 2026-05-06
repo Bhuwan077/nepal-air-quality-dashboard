@@ -1,0 +1,5 @@
+location_id,location_name,parameter,value,unit,datetimeUtc,datetimeLocal,timezone,latitude,longitude,country_iso,isMobile,isMonitor,owner_name,provider
+3459,"Embassy Kathmandu","pm25",25,"µg/m³","2026-05-05T00:15:00Z","2026-05-05T06:00:00+05:45","Asia/Kathmandu",27.738703,85.336206,,,,"Unknown Governmental Organization","AirNow"
+3459,"Embassy Kathmandu","pm25",30,"µg/m³","2026-05-05T01:15:00Z","2026-05-05T07:00:00+05:45","Asia/Kathmandu",27.738703,85.336206,,,,"Unknown Governmental Organization","AirNow"
+3459,"Embassy Kathmandu","pm25",41,"µg/m³","2026-05-05T02:15:00Z","2026-05-05T08:00:00+05:45","Asia/Kathmandu",27.738703,85.336206,,,,"Unknown Governmental Organization","AirNow"
+3459,"Embassy Kathmandu","pm25",30,"µg/m³","2026-05-05T03:15:00Z","2026-05-05T09:00:00+05:45","Asia/Kathmandu",27.738703,85.336206,,,,"Unknown Governmental Organization","AirNow"
